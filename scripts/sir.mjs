@@ -8,6 +8,7 @@ import {saveDebugFile} from "./debug-file.mjs";
 import {registerHubModule} from "./hub.mjs";
 import {applyModuleLanguage} from "./language.mjs";
 import {ReplayRecorder, canRecord} from "./recorder.mjs";
+import {sampleWindows} from "./sample-windows.mjs";
 import {noticeNewVersions, runSelfTest} from "./selftest.mjs";
 import {changeLanguage, registerSettings} from "./settings.mjs";
 import {countFeature, registerUsage} from "./usage.mjs";
@@ -106,6 +107,8 @@ Hooks.once("init", () => {
     status: () => recorder?.describe() ?? {state: "off"},
     /** Open a clip file in the viewer. */
     show: (path, options) => ClipViewer.show(path, options),
+    /** Sample windows with made-up clips, nothing is saved (translators, testing). */
+    samples: () => sampleWindows(),
     /** Check the module (GM). */
     runSelfTest,
     /** Save the debug file of Sephral's modules (GM). */

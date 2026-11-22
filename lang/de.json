@@ -122,6 +122,26 @@
       "Hint": "Eine Datei über alle Module von Sephral in dieser Welt, für Fehlerberichte. Sie enthält Chattexte und Flüsternachrichten.",
       "Entry": "Debug-Datei speichern (Sephral’s Module)",
       "Saved": "Debug-Datei gespeichert: {file}. Sie enthält Chattexte und Flüsternachrichten, prüfe sie vor dem Teilen."
+    },
+    "Sample": {
+      "groupCards": "Clips im Chat",
+      "groupWindows": "Fenster und Zustände",
+      "clip": {
+        "manual": "Clip: Wiederholung",
+        "crit": "Clip: Kritischer Treffer",
+        "fumble": "Clip: Patzer",
+        "private": "Clip: privat, nur für dich"
+      },
+      "shareGm": "Frage: Clip des SL für alle zeigen",
+      "sharePlayer": "Frage: privaten Clip für alle zeigen",
+      "viewer": "Große Ansicht eines Clips",
+      "states": "Aufnahmezustände und Meldungen",
+      "State": {
+        "recording": "Nimmt auf",
+        "paused": "Mit dem Schalter pausiert",
+        "slow": "Auf einem langsamen Bildschirm pausiert",
+        "off": "Kann nicht aufnehmen"
+      }
     }
   }
 }

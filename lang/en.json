@@ -122,6 +122,26 @@
       "Hint": "One file about all of Sephral's modules in this world, for bug reports. It contains chat text and whispers.",
       "Entry": "Save Debug File (Sephral’s Modules)",
       "Saved": "Debug file saved: {file}. It contains chat text and whispers, check it before you share it."
+    },
+    "Sample": {
+      "groupCards": "Clips in the chat",
+      "groupWindows": "Windows and states",
+      "clip": {
+        "manual": "Clip: Replay",
+        "crit": "Clip: Critical hit",
+        "fumble": "Clip: Fumble",
+        "private": "Clip: private, only for you"
+      },
+      "shareGm": "Question: show a GM clip to everyone",
+      "sharePlayer": "Question: show a private clip to everyone",
+      "viewer": "Larger view of a clip",
+      "states": "Recording states and messages",
+      "State": {
+        "recording": "Recording",
+        "paused": "Paused with the switch",
+        "slow": "Paused on a slow screen",
+        "off": "Cannot record"
+      }
     }
   }
 }

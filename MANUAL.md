@@ -93,6 +93,7 @@ api.pause();                              // like the switch in the controls
 api.resume();
 api.status();                             // {state, size, fps, seconds, bufferedSeconds, avgCopyMs, canvasFps, ...}
 api.show("worlds/<world>/sephrals-instant-replay/clips/<file>.webm");   // open a clip in the window
+api.samples();                            // sample windows with made-up clips, nothing is saved
 await api.runSelfTest();                  // GM
 await api.saveDebugFile();                // GM
 ```
