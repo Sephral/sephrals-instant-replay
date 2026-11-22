@@ -25,7 +25,8 @@ function keysOf(object, prefix="") {
  * @returns {Promise<string[]>}
  */
 async function files(dir) {
-  const list = await readdir(dir, {withFileTypes: true});
+  // A folder without files (templates) is not in git, so a fresh checkout does not have it
+  const list = await readdir(dir, {withFileTypes: true}).catch(() => []);
   return (await Promise.all(list.map(e => (e.isDirectory() ? files(path.join(dir, e.name)) : [path.join(dir, e.name)])))).flat();
 }
 
