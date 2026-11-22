@@ -2,7 +2,7 @@
   "id": "sephrals-instant-replay",
   "title": "Sephral’s Instant Replay",
   "description": "Save the last seconds of the battle map as a short clip with one click, or automatically on a critical hit or fumble. Watch it in slow motion in the chat, download it and share it. Every screen records only what its own player sees.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "compatibility": {
     "minimum": 13,
     "verified": "14.370"
