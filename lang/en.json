@@ -1,0 +1,127 @@
+{
+  "SIR": {
+    "LANGUAGE": {
+      "default": "Like Foundry",
+      "de": "Deutsch",
+      "en": "English"
+    },
+    "SETTINGS": {
+      "uiLanguage": {
+        "name": "Module language",
+        "hint": "Language of Instant Replay on this device. \"Like Foundry\" follows Foundry's language."
+      },
+      "enabled": {
+        "name": "Record the map on this device",
+        "hint": "Keeps the last seconds of the battle map ready, so one click saves them as a clip. Nothing leaves your device until you save a clip. Switch it off on a weak computer."
+      },
+      "seconds": {
+        "name": "Seconds to keep",
+        "hint": "A saved clip is at least this long, and up to twice as long."
+      },
+      "quality": {
+        "name": "Picture quality",
+        "hint": "Sharper clips take more of your computer and more space on the server.",
+        "small": "Small (480 wide, light)",
+        "normal": "Normal (640 wide)",
+        "sharp": "Sharp (960 wide)"
+      },
+      "minFps": {
+        "name": "Pause below this frame rate",
+        "hint": "When the map runs slower than this for a few seconds, recording pauses and starts again after a minute. 0 never pauses."
+      },
+      "autoClip": {
+        "name": "Clip automatically",
+        "hint": "Saves a clip for the player whose roll it was, a moment after the roll. Off by default.",
+        "off": "Off",
+        "crits": "On critical hits",
+        "fumbles": "On fumbles",
+        "both": "On critical hits and fumbles"
+      },
+      "autoKinds": {
+        "name": "Which rolls count",
+        "hint": "Attacks only, or every d20 roll. Pathfinder 2e reads the degree of success, other systems the natural 20 or 1.",
+        "attacks": "Attack rolls",
+        "all": "All d20 rolls"
+      },
+      "playerClips": {
+        "name": "Clips of players",
+        "hint": "Players record their own screen, never the GM's. Choose who sees what a player saves, or switch it off for players.",
+        "public": "Shown to everyone in the chat",
+        "gm": "Shown only to the GM",
+        "off": "Players cannot record"
+      },
+      "theme": {
+        "name": "Look",
+        "hint": "Signature shows the windows on warm paper, Foundry keeps them dark like the rest of Foundry.",
+        "signature": "Signature (paper)",
+        "foundry": "Foundry (dark)"
+      }
+    },
+    "gear": "Settings",
+    "Control": {
+      "save": "Save the last seconds",
+      "record": "Recording the map"
+    },
+    "Clip": {
+      "manual": "Replay",
+      "crit": "Critical hit",
+      "fumble": "Fumble",
+      "length": "{seconds} s",
+      "normal": "1x",
+      "normalTip": "Normal speed",
+      "slowTip": "Slow motion at {speed}",
+      "enlarge": "Larger view",
+      "download": "Download the clip",
+      "share": "Show everyone"
+    },
+    "Share": {
+      "title": "Show this clip to everyone?",
+      "text": "A GM's clip shows the GM's own screen, with everything the GM can see, including hidden tokens, notes and doors. Check it before you show it.",
+      "textPlayer": "This clip is private. It shows what that player sees, and it may come from a private roll. Show it to everyone?",
+      "yes": "Show everyone",
+      "no": "Keep private"
+    },
+    "Viewer": {
+      "title": "Replay"
+    },
+    "Notify": {
+      "empty": "Nothing recorded yet. Give the map a few seconds and try again.",
+      "tooBig": "The clip is too big to save. Lower the picture quality or the seconds.",
+      "saved": "Clip saved ({seconds} s).",
+      "sent": "Clip sent to the GM to be saved ({seconds} s).",
+      "noGM": "No GM is online to store the clip. It was downloaded to your computer instead.",
+      "failed": "The clip could not be saved. It was downloaded to your computer instead.",
+      "slow": "The map runs at {fps} frames per second, so Instant Replay paused itself. It tries again in a minute.",
+      "recorderError": "The recorder in this browser stopped with an error. Details are in the debug file.",
+      "paused": "Recording is paused. Switch it on in the token controls.",
+      "notRecording": "This browser is not recording the map right now."
+    },
+    "SELFTEST": {
+      "Title": "Self test",
+      "Run": "Run self test",
+      "Hint": "Checks after an update that everything the module relies on is there.",
+      "Passed": "Self test passed: {checks} checks.",
+      "Problems": "Self test: {problems} problems in {checks} checks.",
+      "Version": "Foundry {current}, verified with {tested}.",
+      "NewVersions": "Foundry is newer than the verified version ({versions}). Run the self test if something looks wrong.",
+      "Dialog": "Foundry's dialogs are missing.",
+      "MediaRecorder": "This browser cannot record video (no MediaRecorder).",
+      "CaptureStream": "This browser cannot record a canvas (no captureStream).",
+      "Codec": "This browser has no video format the recorder can use.",
+      "Canvas": "The scene canvas is not available.",
+      "Ticker": "Foundry's canvas ticker is missing.",
+      "Upload": "This user may not upload files, so players' clips cannot be stored.",
+      "Socket": "The module socket is missing.",
+      "Frames": "The recorder runs but copied no frame yet.",
+      "Duration": "The video length fix does not work.",
+      "Texts": "Missing texts: {keys}"
+    },
+    "DEBUG": {
+      "Title": "Debug file",
+      "Save": "Save debug file",
+      "Hint": "One file about all of Sephral's modules in this world, for bug reports. It contains chat text and whispers.",
+      "Entry": "Save Debug File (Sephral’s Modules)",
+      "Saved": "Debug file saved: {file}. It contains chat text and whispers, check it before you share it."
+    }
+  }
+}

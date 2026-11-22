@@ -1,0 +1,146 @@
+/* Sephral’s Instant Replay */
+
+/* Colors: the warm signature look by default, the dark Foundry look per user */
+.sir-app {
+  --sir-paper: #fbf6ea;
+  --sir-paper-2: #f3ecde;
+  --sir-card: rgb(255 250 240 / 0.92);
+  --sir-ink: #1f1a17;
+  --sir-muted: #6f655d;
+  --sir-line: rgb(73 49 32 / 0.14);
+  --sir-soft: rgb(73 49 32 / 0.07);
+  --sir-field: #fffdf7;
+  --sir-accent: #9c3b22;
+  --sir-accent-soft: rgb(156 59 34 / 0.12);
+  --sir-on-accent: #fffaf0;
+  --sir-radius: 12px;
+  --sir-thumb: #3b332d;
+}
+
+.sir-app[data-sir-theme="foundry"] {
+  --sir-paper: #24211e;
+  --sir-paper-2: #1c1a18;
+  --sir-card: rgb(255 255 255 / 0.05);
+  --sir-ink: #ece5d8;
+  --sir-muted: #aba191;
+  --sir-line: rgb(255 255 255 / 0.12);
+  --sir-soft: rgb(255 255 255 / 0.06);
+  --sir-field: rgb(0 0 0 / 0.25);
+  --sir-accent: #d8784e;
+  --sir-accent-soft: rgb(216 120 78 / 0.18);
+  --sir-on-accent: #1c1a18;
+  --sir-radius: 6px;
+  --sir-thumb: #111;
+}
+
+.sir-app .window-content {
+  padding: 0;
+  background: linear-gradient(180deg, var(--sir-paper) 0%, var(--sir-paper-2) 100%);
+  color: var(--sir-ink);
+}
+
+
+/* .sir-app is set on every window of the module, with data-sir-theme="signature|foundry" */
+
+/* Clip in the chat */
+.sir-clip {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.sir-clip .sir-video,
+.sir-viewer .sir-video {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 60vh;
+  border-radius: 6px;
+  background: #000;
+  border: 0;
+}
+
+.sir-clip .sir-caption,
+.sir-viewer .sir-caption {
+  font-size: var(--font-size-12, 12px);
+  opacity: 0.8;
+}
+
+.sir-tools {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.sir-speeds,
+.sir-actions {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.sir-tools .sir-speed,
+.sir-tools .sir-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 28px;
+  height: 26px;
+  margin: 0;
+  padding: 0 8px;
+  line-height: 1;
+  font-size: var(--font-size-12, 12px);
+  border-radius: 6px;
+  border: 1px solid rgb(127 127 127 / 0.4);
+  background: rgb(127 127 127 / 0.12);
+  color: inherit;
+  cursor: pointer;
+  text-decoration: none;
+  text-transform: none;
+}
+
+.sir-tools .sir-speed:hover,
+.sir-tools .sir-action:hover {
+  background: rgb(127 127 127 / 0.25);
+}
+
+.sir-tools .sir-speed.active {
+  background: #9c3b22;
+  border-color: #9c3b22;
+  color: #fffaf0;
+}
+
+/* Viewer window */
+.sir-viewer .window-content {
+  padding: 10px;
+  gap: 8px;
+}
+
+.sir-viewer-body {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+
+.sir-viewer .sir-tools .sir-speed,
+.sir-viewer .sir-tools .sir-action {
+  color: var(--sir-ink);
+  border-color: var(--sir-line);
+  background: var(--sir-soft);
+}
+
+.sir-viewer .sir-tools .sir-speed.active {
+  background: var(--sir-accent);
+  border-color: var(--sir-accent);
+  color: var(--sir-on-accent);
+}
+
+/* The recording switch in the token controls glows red while it records */
+#scene-controls [data-tool="sir-pause"].active i,
+#scene-controls [data-tool="sir-pause"][aria-pressed="true"] i {
+  color: #e0452f;
+}

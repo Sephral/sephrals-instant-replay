@@ -1,0 +1,127 @@
+{
+  "SIR": {
+    "LANGUAGE": {
+      "default": "Wie Foundry",
+      "de": "Deutsch",
+      "en": "English"
+    },
+    "SETTINGS": {
+      "uiLanguage": {
+        "name": "Modulsprache",
+        "hint": "Sprache von Instant Replay auf diesem Gerät. \"Wie Foundry\" folgt der Sprache von Foundry."
+      },
+      "enabled": {
+        "name": "Karte auf diesem Gerät aufnehmen",
+        "hint": "Hält die letzten Sekunden der Karte bereit, damit ein Klick sie als Clip speichert. Nichts verlässt dein Gerät, bis du einen Clip speicherst. Auf einem schwachen Rechner ausschalten."
+      },
+      "seconds": {
+        "name": "Sekunden aufbewahren",
+        "hint": "Ein gespeicherter Clip dauert mindestens so lange, höchstens doppelt so lange."
+      },
+      "quality": {
+        "name": "Bildqualität",
+        "hint": "Schärfere Clips belasten deinen Rechner stärker und brauchen mehr Platz auf dem Server.",
+        "small": "Klein (480 breit, leicht)",
+        "normal": "Normal (640 breit)",
+        "sharp": "Scharf (960 breit)"
+      },
+      "minFps": {
+        "name": "Pause unter dieser Bildrate",
+        "hint": "Läuft die Karte einige Sekunden langsamer, pausiert die Aufnahme und startet nach einer Minute neu. 0 pausiert nie."
+      },
+      "autoClip": {
+        "name": "Clips automatisch speichern",
+        "hint": "Speichert kurz nach dem Wurf einen Clip für den Spieler, der gewürfelt hat. Standardmäßig aus.",
+        "off": "Aus",
+        "crits": "Bei kritischen Treffern",
+        "fumbles": "Bei Patzern",
+        "both": "Bei kritischen Treffern und Patzern"
+      },
+      "autoKinds": {
+        "name": "Welche Würfe zählen",
+        "hint": "Nur Angriffe oder jeder W20-Wurf. Pathfinder 2e liest den Erfolgsgrad, andere Systeme die natürliche 20 oder 1.",
+        "attacks": "Angriffswürfe",
+        "all": "Alle W20-Würfe"
+      },
+      "playerClips": {
+        "name": "Clips der Spieler",
+        "hint": "Spieler nehmen ihren eigenen Bildschirm auf, nie den der SL. Lege fest, wer sieht, was ein Spieler speichert, oder schalte es für Spieler aus.",
+        "public": "Für alle im Chat sichtbar",
+        "gm": "Nur für die SL sichtbar",
+        "off": "Spieler können nicht aufnehmen"
+      },
+      "theme": {
+        "name": "Aussehen",
+        "hint": "Signature zeigt die Fenster auf warmem Papier, Foundry hält sie dunkel wie den Rest von Foundry.",
+        "signature": "Signature (Papier)",
+        "foundry": "Foundry (dunkel)"
+      }
+    },
+    "gear": "Einstellungen",
+    "Control": {
+      "save": "Die letzten Sekunden speichern",
+      "record": "Karte wird aufgenommen"
+    },
+    "Clip": {
+      "manual": "Wiederholung",
+      "crit": "Kritischer Treffer",
+      "fumble": "Patzer",
+      "length": "{seconds} s",
+      "normal": "1x",
+      "normalTip": "Normale Geschwindigkeit",
+      "slowTip": "Zeitlupe {speed}",
+      "enlarge": "Größere Ansicht",
+      "download": "Clip herunterladen",
+      "share": "Allen zeigen"
+    },
+    "Share": {
+      "title": "Diesen Clip allen zeigen?",
+      "text": "Der Clip einer SL zeigt den Bildschirm der SL mit allem, was die SL sieht, auch verborgene Token, Notizen und Türen. Schau ihn dir an, bevor du ihn zeigst.",
+      "textPlayer": "Dieser Clip ist privat. Er zeigt, was dieser Spieler sieht, und kann von einem privaten Wurf stammen. Allen zeigen?",
+      "yes": "Allen zeigen",
+      "no": "Privat lassen"
+    },
+    "Viewer": {
+      "title": "Wiederholung"
+    },
+    "Notify": {
+      "empty": "Noch nichts aufgenommen. Gib der Karte ein paar Sekunden und versuche es noch einmal.",
+      "tooBig": "Der Clip ist zu groß zum Speichern. Wähle eine niedrigere Bildqualität oder weniger Sekunden.",
+      "saved": "Clip gespeichert ({seconds} s).",
+      "sent": "Clip an die SL zum Speichern geschickt ({seconds} s).",
+      "noGM": "Es ist keine SL online, die den Clip speichern könnte. Er wurde stattdessen auf deinen Rechner heruntergeladen.",
+      "failed": "Der Clip konnte nicht gespeichert werden. Er wurde stattdessen auf deinen Rechner heruntergeladen.",
+      "slow": "Die Karte läuft mit {fps} Bildern pro Sekunde, deshalb hat Instant Replay pausiert. In einer Minute versucht es die Aufnahme erneut.",
+      "recorderError": "Die Aufnahme in diesem Browser wurde wegen eines Fehlers angehalten. Einzelheiten stehen in der Debug-Datei.",
+      "paused": "Die Aufnahme ist pausiert. Schalte sie in der Token-Steuerung ein.",
+      "notRecording": "Dieser Browser nimmt die Karte gerade nicht auf."
+    },
+    "SELFTEST": {
+      "Title": "Selbsttest",
+      "Run": "Selbsttest starten",
+      "Hint": "Prüft nach einem Update, ob alles da ist, worauf das Modul baut.",
+      "Passed": "Selbsttest bestanden: {checks} Prüfungen.",
+      "Problems": "Selbsttest: {problems} von {checks} Prüfungen fehlgeschlagen.",
+      "Version": "Foundry {current}, geprüft mit {tested}.",
+      "NewVersions": "Foundry ist neuer als die geprüfte Version ({versions}). Starte den Selbsttest, wenn etwas nicht stimmt.",
+      "Dialog": "Foundrys Dialoge fehlen.",
+      "MediaRecorder": "Dieser Browser kann kein Video aufnehmen (kein MediaRecorder).",
+      "CaptureStream": "Dieser Browser kann die Spielfläche nicht aufnehmen (kein captureStream).",
+      "Codec": "Dieser Browser hat kein Videoformat, das die Aufnahme nutzen kann.",
+      "Canvas": "Die Spielfläche der Szene ist nicht verfügbar.",
+      "Ticker": "Der Ticker von Foundrys Spielfläche fehlt.",
+      "Upload": "Dieser Benutzer darf keine Dateien hochladen, deshalb können Clips der Spieler nicht gespeichert werden.",
+      "Socket": "Der Socket des Moduls fehlt.",
+      "Frames": "Die Aufnahme läuft, hat aber noch kein Bild kopiert.",
+      "Duration": "Die Korrektur der Videolänge funktioniert nicht.",
+      "Texts": "Fehlende Texte: {keys}"
+    },
+    "DEBUG": {
+      "Title": "Debug-Datei",
+      "Save": "Debug-Datei speichern",
+      "Hint": "Eine Datei über alle Module von Sephral in dieser Welt, für Fehlerberichte. Sie enthält Chattexte und Flüsternachrichten.",
+      "Entry": "Debug-Datei speichern (Sephral’s Module)",
+      "Saved": "Debug-Datei gespeichert: {file}. Sie enthält Chattexte und Flüsternachrichten, prüfe sie vor dem Teilen."
+    }
+  }
+}
