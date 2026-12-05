@@ -10,6 +10,7 @@ import {messageContent} from "./clips.mjs";
 import {supportedMime} from "./recorder.mjs";
 import {SAMPLE_SIZE, sampleClips, sampleFrame, sampleStates} from "./sample-data.mjs";
 import {markSample, openSampleChat, openSampleHtml, sampleBlocked, sampleId} from "./samples.mjs";
+import {tipListHtml} from "./tips.mjs";
 import {injectDuration} from "./webm.mjs";
 
 /** @type {Promise<{url: string, poster: string}>|null} */
@@ -184,6 +185,7 @@ export function sampleWindows() {
     html("share-gm", t("SIR.Sample.shareGm"), t("SIR.Share.title"), questionHtml("SIR.Share.text"), 420),
     html("share-player", t("SIR.Sample.sharePlayer"), t("SIR.Share.title"), questionHtml("SIR.Share.textPlayer"), 420),
     {id: "viewer", label: t("SIR.Sample.viewer"), group: windows, open: openViewer},
-    html("states", t("SIR.Sample.states"), t("SIR.Sample.states"), statesHtml, 460)
+    html("states", t("SIR.Sample.states"), t("SIR.Sample.states"), statesHtml, 460),
+    html("tips", t("SIR.Sample.tips"), t("SIR.Sample.tips"), () => tipListHtml(MODULE_ID), 560)
   ];
 }

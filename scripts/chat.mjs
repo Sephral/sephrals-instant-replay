@@ -4,6 +4,7 @@
  */
 
 import {MODULE_ID, addSettingsGear, esc, setting, t} from "./config.mjs";
+import {tipUsed, renderTip} from "./tips.mjs";
 import {countFeature} from "./usage.mjs";
 
 /** The playback speeds of the buttons. */
@@ -57,6 +58,7 @@ function speedRow(video) {
       video.playbackRate = speed;
       if ( video.paused ) video.play().catch(() => {});
       for ( const other of row.querySelectorAll(".sir-speed") ) other.classList.toggle("active", other === button);
+      if ( speed !== 1 ) tipUsed(MODULE_ID, "slowMotion");
     });
     if ( speed === 1 ) button.classList.add("active");
     row.append(button);
@@ -90,6 +92,7 @@ export function onRenderChatMessage(message, html) {
   download.download = downloadName(clip.path);
   download.dataset.tooltip = t("SIR.Clip.download");
   download.setAttribute("aria-label", t("SIR.Clip.download"));
+  download.addEventListener("click", () => tipUsed(MODULE_ID, "download"));
   download.innerHTML = '<i class="fa-solid fa-download"></i>';
   actions.append(enlarge, download);
   if ( game.user.isGM && message.whisper?.length ) {
@@ -133,6 +136,7 @@ async function shareClip(message) {
   });
   if ( !yes ) return;
   await message.update({whisper: []});
+  tipUsed(MODULE_ID, "clipShared");
 }
 
 /**
@@ -191,6 +195,7 @@ export class ClipViewer extends foundry.applications.api.ApplicationV2 {
     download.href = context.path;
     download.download = downloadName(context.path);
     download.dataset.tooltip = t("SIR.Clip.download");
+    download.addEventListener("click", () => tipUsed(MODULE_ID, "download"));
     download.innerHTML = '<i class="fa-solid fa-download"></i>';
     const actions = document.createElement("div");
     actions.className = "sir-actions";
@@ -210,5 +215,17 @@ export class ClipViewer extends foundry.applications.api.ApplicationV2 {
     await super._onRender?.(context, options);
     this.element.dataset.sirTheme = setting("theme");
     addSettingsGear(this.element);
+    renderTip(this.element.querySelector(".window-content"), MODULE_ID, {app: this});
+    if ( !options?.isFirstRender ) return;
+    // The window is placed before the clip loaded: when the clip fills it, keep the whole window in the screen
+    const fit = () => {
+      this.setPosition({height: "auto"});
+      const height = this.element.offsetHeight;
+      this.setPosition({top: Math.max(8, Math.round((window.innerHeight - height) / 2))});
+    };
+    const video = this.element.querySelector("video");
+    if ( !video ) return;
+    if ( video.readyState >= 1 ) fit();
+    else video.addEventListener("loadedmetadata", fit, {once: true});
   }
 }

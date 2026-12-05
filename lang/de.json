@@ -141,7 +141,15 @@
         "paused": "Mit dem Schalter pausiert",
         "slow": "Auf einem langsamen Bildschirm pausiert",
         "off": "Kann nicht aufnehmen"
-      }
+      },
+      "tips": "Tipps (Wusstest du?)"
+    },
+    "Tips": {
+      "slowMotion": "Mit den Knöpfen 0.5x und 0.25x läuft ein Clip in Zeitlupe, so siehst du jeden Treffer genau.",
+      "download": "Mit dem Pfeil unter dem Clip lädst du ihn als Datei herunter und teilst ihn, wo du willst.",
+      "recordSwitch": "Auf einem langsamen Rechner schaltest du die Aufnahme mit dem Punkt in den Token-Werkzeugen aus.",
+      "autoClip": "Schalte in den Einstellungen „Clips automatisch speichern“ ein, dann hältst du jeden kritischen Treffer und Patzer fest.",
+      "share": "Ein Clip der Spielleitung bleibt privat, bis du auf seiner Chatkarte „Allen zeigen“ anklickst."
     }
   }
 }

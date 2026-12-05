@@ -141,7 +141,15 @@
         "paused": "Paused with the switch",
         "slow": "Paused on a slow screen",
         "off": "Cannot record"
-      }
+      },
+      "tips": "Tips (Did you know?)"
+    },
+    "Tips": {
+      "slowMotion": "The buttons 0.5x and 0.25x play a clip in slow motion, so you can see every hit.",
+      "download": "The arrow below a clip downloads it as a file, ready to share anywhere.",
+      "recordSwitch": "On a slow computer, switch the recording off with the dot in the token controls.",
+      "autoClip": "Turn on \"Clip automatically\" in the settings and every critical hit or fumble is saved for you.",
+      "share": "A clip saved by the GM stays private until you click \"Show everyone\" on its chat card."
     }
   }
 }

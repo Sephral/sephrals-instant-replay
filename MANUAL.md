@@ -68,6 +68,10 @@ Device settings belong to one browser, world settings are the GM's choice for th
 
 The settings tab also has *Sephral’s Modules* (first entry), *Run self test* and *Save debug file*.
 
+## Tips
+
+The clip window shows one quiet tip at a time about a feature you have not used yet (*Did you know?*), with *Show me*, *Next tip*, *Hide this tip* and *No tips*. Tips are kept in the browser per world. The client setting *Show tips* switches them off. The sample windows list all tips.
+
 ## Self test
 
 *Run self test* in the module settings (GMs) checks that the browser can record a canvas, that a video format is available, that the scene canvas and its ticker exist, that this user may upload files, that the socket is there, that the recorder has copied frames and that the video length fix works. The result appears as a notice and as a whisper in the chat. It also tells you once when Foundry is newer than the version the module was verified with.

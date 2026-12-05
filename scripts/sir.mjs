@@ -1,11 +1,13 @@
 import {onCreateChatMessage} from "./auto-clip.mjs";
 import {ClipViewer, onRenderChatMessage} from "./chat.mjs";
 import {SOCKET, onSocketMessage, prepareFolder, saveClip} from "./clips.mjs";
-import {MODULE_ID, TESTED_VERSIONS, setting, t} from "./config.mjs";
-import {onGetSceneControlButtons, recordingAllowed, refreshControls} from "./controls.mjs";
+import {MODULE_ID, TESTED_VERSIONS, openSettings, setting, t} from "./config.mjs";
+import {onGetSceneControlButtons, pulseControl, recordingAllowed, refreshControls} from "./controls.mjs";
 import {registerDebug, runtime, trace} from "./debug.mjs";
 import {saveDebugFile} from "./debug-file.mjs";
 import {registerHubModule} from "./hub.mjs";
+import {registerTips, tipUsed} from "./tips.mjs";
+import {replayTips} from "./replay-tips.mjs";
 import {applyModuleLanguage} from "./language.mjs";
 import {ReplayRecorder, canRecord} from "./recorder.mjs";
 import {sampleWindows} from "./sample-windows.mjs";
@@ -74,6 +76,7 @@ async function save(kind = "manual", rollWhisper = []) {
  */
 function toggle(active) {
   if ( !recorder ) return;
+  tipUsed(MODULE_ID, "recordSwitch");
   if ( active ) recorder.resume();
   else recorder.pause();
   refreshControls();
@@ -81,6 +84,8 @@ function toggle(active) {
 
 Hooks.once("init", () => {
   registerHubModule({moduleId: MODULE_ID, tested: TESTED_VERSIONS});
+  registerTips(MODULE_ID, replayTips({recordingAllowed, autoClipOn: () => setting("autoClip") !== "off", openSettings,
+    pulseControl}));
   registerSettings({
     language: value => changeLanguage(value, redraw),
     redraw,
@@ -137,6 +142,7 @@ Hooks.on("createChatMessage", (message, options, userId) => {
   if ( clip && (game.user.id === game.users.activeGM?.id) && (Date.now() - (clip.at ?? 0) < 60_000) ) {
     countFeature(MODULE_ID, clip.kind === "manual" ? "clipManual" : "clipAuto");
   }
+  if ( clip && (clip.kind !== "manual") && game.user.isGM ) tipUsed(MODULE_ID, "clipAuto");
   onCreateChatMessage(message, options, userId, (kind, whisper) => save(kind, whisper), () => !!recorder?.recording);
 });
 

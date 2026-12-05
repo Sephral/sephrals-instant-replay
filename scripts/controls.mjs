@@ -48,6 +48,18 @@ export function onGetSceneControlButtons(controls, api) {
 }
 
 /**
+ * Let the recording switch in the token controls pulse ("Show me" of a tip).
+ */
+export function pulseControl() {
+  const button = document.querySelector(`#scene-controls [data-tool="${PAUSE_TOOL}"]`);
+  if ( !button ) return;
+  button.classList.remove("sephral-tip-pulse");
+  void button.offsetWidth;
+  button.classList.add("sephral-tip-pulse");
+  setTimeout(() => button.classList.remove("sephral-tip-pulse"), 2600);
+}
+
+/**
  * Draw the controls again after a setting or the recorder state changed.
  */
 export function refreshControls() {
