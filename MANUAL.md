@@ -80,7 +80,7 @@ The clip window shows one quiet tip at a time about a feature you have not used 
 
 For bug reports, the GM saves one file about all of Sephral’s modules in this world: `Save debug file` in the module settings, or `Save Debug File (Sephral’s Modules)` in the context menu of a chat message. The module's part lists the state of the recorder (picture size, buffer, frame rate, cost of one copy), the settings and the recent saves, never the clips.
 
-The file contains chat text and whispers. Check it before you share it.
+It starts with a short summary and also lists where the world runs, the errors and warnings of the session from every source and the core and system settings the module depends on. The file contains chat text, whispers and error messages. Check it before you share it.
 
 ## Sephral’s Modules
 
