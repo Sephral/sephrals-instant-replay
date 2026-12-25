@@ -60,7 +60,8 @@
     "gear": "Settings",
     "Control": {
       "save": "Save the last seconds",
-      "record": "Recording the map"
+      "record": "Recording the map",
+      "menu": "Save a clip"
     },
     "Clip": {
       "manual": "Replay",

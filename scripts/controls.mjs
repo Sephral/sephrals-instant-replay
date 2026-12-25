@@ -5,7 +5,7 @@
 import {setting} from "./config.mjs";
 import {canRecord} from "./recorder.mjs";
 
-const SAVE_TOOL = "sir-save";
+export const SAVE_TOOL = "sir-save";
 const PAUSE_TOOL = "sir-pause";
 
 /**

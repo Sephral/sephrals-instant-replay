@@ -60,7 +60,8 @@
     "gear": "Einstellungen",
     "Control": {
       "save": "Die letzten Sekunden speichern",
-      "record": "Karte wird aufgenommen"
+      "record": "Karte wird aufgenommen",
+      "menu": "Clip sichern"
     },
     "Clip": {
       "manual": "Wiederholung",

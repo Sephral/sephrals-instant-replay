@@ -2,10 +2,11 @@ import {onCreateChatMessage} from "./auto-clip.mjs";
 import {ClipViewer, onRenderChatMessage} from "./chat.mjs";
 import {SOCKET, onSocketMessage, prepareFolder, saveClip} from "./clips.mjs";
 import {MODULE_ID, TESTED_VERSIONS, openSettings, setting, t} from "./config.mjs";
-import {onGetSceneControlButtons, pulseControl, recordingAllowed, refreshControls} from "./controls.mjs";
+import {SAVE_TOOL, onGetSceneControlButtons, pulseControl, recordingAllowed, refreshControls} from "./controls.mjs";
 import {registerDebug, runtime, trace} from "./debug.mjs";
 import {saveDebugFile} from "./debug-file.mjs";
 import {registerHubModule} from "./hub.mjs";
+import {registerTools} from "./menu.mjs";
 import {registerTips, tipUsed} from "./tips.mjs";
 import {replayTips} from "./replay-tips.mjs";
 import {applyModuleLanguage} from "./language.mjs";
@@ -84,6 +85,7 @@ function toggle(active) {
 
 Hooks.once("init", () => {
   registerHubModule({moduleId: MODULE_ID, tested: TESTED_VERSIONS});
+  registerTools(MODULE_ID, {tools: [{control: SAVE_TOOL, title: "SIR.Control.menu", category: "memories", order: 40}]});
   registerTips(MODULE_ID, replayTips({recordingAllowed, autoClipOn: () => setting("autoClip") !== "off", openSettings,
     pulseControl}));
   registerSettings({
